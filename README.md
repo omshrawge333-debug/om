@@ -4,8 +4,8 @@ DBMS Project IIIT-Allahabad Sem 4
 Make sure you install the right Node modules for the Project.
 
 Project Members:
-1>Aditya Y (Me)
-2>John A (lostquark on GitHub)
+1>Aditya Yalamanchi (Me)
+2>John Ambooken (lostquark on GitHub)
 
 Tech Stack used
 ->Node.js (backend)
